@@ -1,0 +1,7 @@
+# Custom table for this Waveshare 16 MB device; write app explicitly at 0x800000.
+# Name, Type, SubType, Offset, Size, Flags
+pocket, app, factory, 0x800000, 0x1D0000,
+nvs, data, nvs, 0x9D0000, 0x10000,
+phy_init, data, phy, 0x9E0000, 0x1000,
+coredump, data, coredump, 0x9F0000, 0x10000,
+

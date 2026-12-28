@@ -1,0 +1,13 @@
+build/
+.pio/
+.vscode/
+.env*
+*.bin
+*.elf
+*.map
+*.log
+*.zip
+*.pem
+*.key
+secrets.h
+FactoryBackup/
